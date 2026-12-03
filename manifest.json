@@ -1,0 +1,10 @@
+{
+  "name": "Generador de Nombres con Estilo",
+  "short_name": "NombresConEstilo",
+  "description": "Generador gratuito de nombres con estilo y letras bonitas Unicode para copiar y pegar.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0f19",
+  "theme_color": "#6366f1",
+  "lang": "es"
+}

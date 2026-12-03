@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de Nombres con Estilo | Letras Bonitas para Copiar y Pegar</title>
+  <meta name="description" content="Generador de nombres con estilo y letras bonitas Unicode para copiar y pegar gratis. Crea nicks originales para Instagram, TikTok, Free Fire, WhatsApp y Discord.">
+  <meta name="keywords" content="generador de nombres con estilo, letras bonitas, nombres para free fire, letras para instagram, fuentes unicode, nicks aesthetic, copiar y pegar">
+  <meta name="author" content="Generador de Nombres con Estilo">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tu-usuario.github.io/generador-nombres-con-estilo/">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#6366f1">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Generador de Nombres con Estilo | Letras Bonitas Unicode">
+  <meta property="og:description" content="Transforma tu nombre en más de 40 estilos de letras bonitas, aesthetic y gamer para copiar y pegar en Instagram, TikTok, Free Fire y WhatsApp.">
+  <meta property="og:url" content="https://tu-usuario.github.io/generador-nombres-con-estilo/">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Generador de Nombres con Estilo | Letras Bonitas">
+  <meta name="twitter:description" content="Crea nombres aesthetic, elegantes y gamer en segundos. 100% gratis y listo para copiar y pegar.">
+
+  <!-- Structured Data (JSON-LD) for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Generador de Nombres con Estilo",
+    "url": "https://tu-usuario.github.io/generador-nombres-con-estilo/",
+    "inLanguage": "es",
+    "applicationCategory": "UtilitiesApplication",
+    "sameAs": "https://generadordeletras.online",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Herramienta gratuita en español para convertir texto normal en nombres con estilo, letras bonitas Unicode y nicks decorados para redes sociales y videojuegos."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Cómo funciona el generador de nombres con estilo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Convierte cada letra de tu texto en caracteres matemáticos y tipográficos del estándar Unicode. Al ser texto real y no una fuente instalada, puedes copiarlo y pegarlo en Instagram, TikTok, WhatsApp, Discord o Free Fire."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Funciona con la letra Ñ y tildes en español?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. El motor detecta automáticamente vocales acentuadas (á, é, í, ó, ú, ü) y la ñ para adaptarlas de forma limpia a cada estilo sin mostrar cuadros rotos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Es gratis usar estos nombres en Free Fire, Instagram o TikTok?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Totalmente gratis y sin límites. Solo escribe tu nombre, elige un estilo o decorador y pulsa el botón Copiar."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="Inicio">
+        <span class="brand-icon" aria-hidden="true">✦</span>
+        <span class="brand-text">Nombres<strong>ConEstilo</strong></span>
+      </a>
+      <nav class="header-actions" aria-label="Acciones rápidas">
+        <button id="favoritesToggleBtn" class="btn btn-ghost" type="button" aria-expanded="false" aria-controls="favoritesSection">
+          <span aria-hidden="true">★</span>
+          <span>Favoritos</span>
+          <span id="favoritesCount" class="badge">0</span>
+        </button>
+        <button id="themeToggleBtn" class="btn btn-icon" type="button" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
+          <span id="themeIcon" aria-hidden="true">☀️</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero & Input Panel -->
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Generador de Nombres con Estilo</h1>
+      <p class="hero-subtitle">
+        Convierte tu nombre en <strong>letras bonitas, aesthetic y gamer</strong> listas para copiar y pegar en Instagram, TikTok, WhatsApp, Discord y Free Fire.
+      </p>
+
+      <div class="input-card">
+        <div class="input-wrapper">
+          <label for="nameInput" class="sr-only">Escribe tu nombre o texto</label>
+          <input
+            type="text"
+            id="nameInput"
+            class="name-input"
+            placeholder="Escribe tu nombre aquí (ej. Sofía, Ángel, ReyGamer)..."
+            maxlength="60"
+            autocomplete="off"
+            spellcheck="false"
+            value="Sofía"
+          >
+          <button id="clearBtn" class="clear-btn" type="button" aria-label="Borrar texto" title="Borrar texto">✕</button>
+        </div>
+
+        <div class="input-meta">
+          <div class="quick-samples" aria-label="Ejemplos rápidos">
+            <span class="meta-label">Ejemplos:</span>
+            <button type="button" class="chip" data-sample="Sofía">Sofía</button>
+            <button type="button" class="chip" data-sample="Ángel">Ángel</button>
+            <button type="button" class="chip" data-sample="Valentina">Valentina</button>
+            <button type="button" class="chip" data-sample="Mateo">Mateo</button>
+            <button type="button" class="chip" data-sample="Leyenda">Leyenda</button>
+          </div>
+          <div class="input-tools">
+            <span id="charCounter" class="char-counter">5 / 60</span>
+            <button id="randomBtn" class="btn btn-secondary" type="button">🎲 Aleatorio</button>
+          </div>
+        </div>
+
+        <!-- Custom Decorator Bar -->
+        <div class="decorator-bar">
+          <span class="meta-label">Decorador:</span>
+          <div id="decoratorOptions" class="decorator-options" role="radiogroup" aria-label="Elegir marco decorativo">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Favorites Drawer (Collapsible) -->
+    <section id="favoritesSection" class="favorites-section hidden" aria-labelledby="favorites-title">
+      <div class="section-header">
+        <h2 id="favorites-title">★ Tus Nombres Favoritos</h2>
+        <button id="clearFavoritesBtn" class="btn btn-danger-ghost" type="button">Limpiar todo</button>
+      </div>
+      <div id="favoritesGrid" class="results-grid"></div>
+    </section>
+
+    <!-- Filter & Search Controls -->
+    <section class="controls-bar" aria-label="Filtros de estilos">
+      <div id="categoryTabs" class="category-tabs" role="tablist" aria-label="Categorías de estilos">
+        <button class="tab active" role="tab" aria-selected="true" data-category="all">Todos</button>
+        <button class="tab" role="tab" aria-selected="false" data-category="elegantes">Elegantes</button>
+        <button class="tab" role="tab" aria-selected="false" data-category="gamer">Gamer / Free Fire</button>
+        <button class="tab" role="tab" aria-selected="false" data-category="aesthetic">Aesthetic</button>
+        <button class="tab" role="tab" aria-selected="false" data-category="especiales">Especiales</button>
+      </div>
+      <div class="search-style-wrap">
+        <label for="styleSearch" class="sr-only">Buscar un estilo</label>
+        <input type="search" id="styleSearch" class="style-search" placeholder="Filtrar estilo (ej. cursiva, gótica, gamer)...">
+      </div>
+    </section>
+
+    <!-- Results Grid -->
+    <section aria-labelledby="results-heading">
+      <div class="results-header">
+        <h2 id="results-heading" class="results-title">Estilos disponibles</h2>
+        <span id="resultsCount" class="results-count">0 estilos</span>
+      </div>
+      <div id="resultsGrid" class="results-grid" aria-live="polite">
+        <!-- Cards rendered by JS -->
+      </div>
+      <p id="emptyState" class="empty-state hidden">No se encontraron estilos con ese filtro. Prueba otra categoría o búsqueda.</p>
+    </section>
+
+    <!-- SEO Editorial & FAQ Section -->
+    <section class="seo-section" aria-labelledby="seo-heading">
+      <div class="seo-grid">
+        <article class="seo-card">
+          <h2 id="seo-heading">¿Dónde puedes usar estas letras bonitas?</h2>
+          <p>
+            Cada nombre generado utiliza caracteres oficiales del estándar <strong>Unicode</strong>. Eso significa que no necesitas descargar ninguna app ni instalar fuentes: el estilo se mantiene intacto al pegarlo en prácticamente cualquier plataforma.
+          </p>
+          <p>¿Buscas aún más fuentes, símbolos y herramientas de texto en español? Visita la versión web completa en <a href="https://generadordeletras.online" target="_blank" rel="noopener">GeneradorDeLetras.online</a>.</p>
+          <ul class="platform-list">
+            <li><strong>Instagram y TikTok:</strong> Biografías, nombres de usuario y comentarios llamativos.</li>
+            <li><strong>Free Fire, PUBG y Roblox:</strong> Nicks de clan, símbolos pro y nombres únicos.</li>
+            <li><strong>WhatsApp y Telegram:</strong> Estados, nombres de grupo y mensajes destacados.</li>
+            <li><strong>Discord, Twitch y YouTube:</strong> Nombres de canal, roles y títulos creativos.</li>
+          </ul>
+        </article>
+
+        <article class="seo-card">
+          <h2>Preguntas frecuentes</h2>
+          <details open>
+            <summary>¿Funciona con tildes y la letra Ñ?</summary>
+            <p>Sí. Nuestro conversor detecta automáticamente caracteres del español (á, é, í, ó, ú, ü, ñ) y los adapta de forma limpia para evitar errores de visualización.</p>
+          </details>
+          <details>
+            <summary>¿Por qué algunos símbolos se ven distintos en Android o iOS?</summary>
+            <p>Cada sistema operativo renderiza los glifos Unicode con su propia tipografía del sistema. Los estilos matemáticos y cursivos tienen compatibilidad casi universal en dispositivos modernos.</p>
+          </details>
+          <details>
+            <summary>¿Puedo guardar mis nombres favoritos?</summary>
+            <p>Sí. Pulsa el icono de estrella (☆) en cualquier resultado para guardarlo localmente en tu navegador y acceder a él cuando quieras.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Generador de Nombres con Estilo · Proyecto de código abierto inspirado en <a href="https://generadordeletras.online" target="_blank" rel="noopener">generadordeletras.online</a> · Licencia MIT.</p>
+      <p class="footer-note">Hecho con HTML, CSS y JavaScript puro — 100% del lado del cliente, sin rastreadores.</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/fonts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
